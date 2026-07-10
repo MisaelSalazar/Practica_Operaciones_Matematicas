@@ -1,0 +1,155 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap');
+ 
+  :root{
+    --bg: #121212;
+    --surface: #1A1A1A;
+    --border: #2B2B2B;
+    --text: #F2F2F2;
+    --text-dim: #8A8A8A;
+    --accent: #7C5CFC;
+  }
+ 
+  *{ box-sizing: border-box; margin:0; padding:0; }
+ 
+  body{
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+    padding-bottom: 80px;
+  }
+ 
+  /* ============ HEADER ============ */
+  .site-header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding: 20px 40px;
+    border-bottom: 1px solid var(--border);
+  }
+ 
+  .brand-name{
+    font-family:'Space Grotesk', sans-serif;
+    font-weight:700;
+    font-size:16px;
+    letter-spacing:-0.01em;
+  }
+ 
+  .nav-links{
+    display:flex;
+    gap: 32px;
+    list-style:none;
+  }
+ 
+  .nav-links a{
+    color: var(--text-dim);
+    text-decoration:none;
+    font-size: 14px;
+    transition: color 0.2s ease;
+  }
+ 
+  .nav-links a:hover,
+  .nav-links a:focus-visible{
+    color: var(--text);
+  }
+ 
+  .header-cta{
+    background: transparent;
+    color: var(--text);
+    border: 1px solid var(--border);
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-family:'Inter', sans-serif;
+    cursor:pointer;
+    transition: border-color 0.2s ease;
+  }
+ 
+  .header-cta:hover{
+    border-color: var(--accent);
+  }
+ 
+  .header-cta:focus-visible,
+  .nav-links a:focus-visible{
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+ 
+  /* ============ DEMO LAYOUT ============ */
+  .demo-stage{
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 64px 24px 0;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap: 40px;
+  }
+ 
+  .card-row{
+    display:flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content:center;
+  }
+ 
+  /* ============ MATHCARD ============ */
+  .math-card{
+    width: 240px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 24px;
+    transition: border-color 0.2s ease;
+  }
+ 
+  .math-card:hover{
+    border-color: var(--accent);
+  }
+ 
+  .math-card__operation{
+    display:flex;
+    align-items:baseline;
+    justify-content:center;
+    gap: 12px;
+    font-family:'Space Grotesk', sans-serif;
+    font-weight:700;
+    font-size: 32px;
+    margin-bottom: 16px;
+  }
+ 
+  .math-card__operator{
+    color: var(--text-dim);
+    font-weight:500;
+    font-size: 20px;
+  }
+ 
+  .math-card__divider{
+    height: 1px;
+    background: var(--border);
+    margin-bottom: 16px;
+  }
+ 
+  .math-card__result{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+  }
+ 
+  .math-card__result-label{
+    font-size: 12px;
+    color: var(--text-dim);
+  }
+ 
+  .math-card__result-value{
+    font-family:'Space Grotesk', sans-serif;
+    font-weight:700;
+    font-size: 18px;
+    color: var(--accent);
+  }
+ 
+  @media (max-width: 640px){
+    .site-header{ padding: 16px 20px; }
+    .nav-links{ display:none; }
+    .demo-stage{ padding-top: 40px; }
+  }
