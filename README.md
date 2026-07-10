@@ -28,7 +28,7 @@ El componente `MathCard` recibe esos valores y puede utilizarlos para realizar o
 
 ---
 
-# ¿Por qué no escribir toda la lógica dentro del JSX?
+# ¿Por qué no escribir toda la lógica dentro del TSX?
 
 Aunque React permite hacer operaciones directamente dentro del TSX:
 
